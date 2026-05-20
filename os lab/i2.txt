@@ -1,0 +1,27 @@
+$AMJ000100250010
+GD10PD10LR10SR20PD20H                  
+$DTA
+Hello World Normal Job1    
+$END0001
+$AMJ000200250002
+GD20PD20GD20PD20GD20PD20H             
+$DTA
+Only one data line here    
+$END0002
+$AMJ000300250002
+GD30PD30GD30PD30GD30PD30H             
+$DTA
+Line one for job three     
+Line two for job three     
+Line three for job three   
+$END0003
+$AMJ000400030010
+GD40LR40SR50SR51SR52SR53SR54PD50H     
+$DTA
+Timer exceeded test data   
+$END0004
+$AMJ000500250010
+GD50PD50LR50ZZ50H                     
+$DTA
+Opcode error test data     
+$END0005
